@@ -1,2 +1,3 @@
-# cv
-CV built using Quarto &amp; Typst
+# Curriculum Vitae
+
+CV built using Typst
